@@ -1,8 +1,8 @@
 package main
 
 import (
-	"along-go/web"
-	"along-go/web/handler"
+	"web-go/web"
+	"web-go/web/handler"
 )
 
 func main() {

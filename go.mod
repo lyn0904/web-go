@@ -1,4 +1,4 @@
-module along-go
+module web-go
 
 go 1.27.3
 
