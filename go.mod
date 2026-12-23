@@ -1,4 +1,4 @@
-module web-go
+module github.com/lyn0904/web-go
 
 go 1.27.3
 

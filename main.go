@@ -1,8 +1,8 @@
 package main
 
 import (
-	"web-go/web"
-	"web-go/web/handler"
+	"github.com/lyn0904/web-go/web"
+	"github.com/lyn0904/web-go/web/handler"
 )
 
 func main() {
